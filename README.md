@@ -1,1 +1,0 @@
-# inchirieri-scule-2
